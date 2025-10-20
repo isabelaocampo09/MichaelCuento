@@ -1,6 +1,6 @@
 package POO.Cuento;
 
-public abstract class Personajes { //abstract = plantilla de base y debe ser completada por otra clase
+public abstract class Personajes { //abstract = plantilla base y debe ser completada por otra clase
 
     private String nombre;
     private String skill;
